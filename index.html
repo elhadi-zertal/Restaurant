@@ -42,11 +42,12 @@
       </div>
 
       <ul class="nav-links" id="nav-links">
-        <li><a href="#hero" class="nav-link active">Home</a></li>
-        <li><a href="#about" class="nav-link">Our Story</a></li>
-        <li><a href="#menu" class="nav-link">Menu</a></li>
-        <li><a href="#gallery" class="nav-link">Gallery</a></li>
-        <li><a href="#contact" class="nav-link">Find Us</a></li>
+        <li><a href="#hero" class="nav-link active" data-i18n="nav_home">Home</a></li>
+        <li><a href="#about" class="nav-link" data-i18n="nav_story">Our Story</a></li>
+        <li><a href="#menu" class="nav-link" data-i18n="nav_menu">Menu</a></li>
+        <li><a href="#gallery" class="nav-link" data-i18n="nav_gallery">Gallery</a></li>
+        <li><a href="#contact" class="nav-link" data-i18n="nav_contact">Find Us</a></li>
+        <li><button id="lang-toggle" class="lang-switch-btn" aria-label="Switch Language">عربي</button></li>
       </ul>
     </div>
   </nav>
@@ -55,10 +56,10 @@
   <header class="hero" id="hero">
     <div class="hero-bg-overlay"></div>
     <div class="hero-content reveal-on-scroll">
-      <span class="hero-subtitle">Welcome to دار الزيتون</span>
-      <h1 class="hero-title">Dar Zitoun</h1>
-      <p class="hero-tagline">Authentic Algerian Flavors in the Heart of Algiers</p>
-      <a href="#menu" class="btn btn-primary">See Our Menu</a>
+      <span class="hero-subtitle" data-i18n="hero_welcome">Welcome to Dar Zitoun</span>
+      <h1 class="hero-title" data-i18n="hero_title">Dar Zitoun</h1>
+      <p class="hero-tagline" data-i18n="hero_tagline">Authentic Algerian Flavors in the Heart of Algiers</p>
+      <a href="#menu" class="btn btn-primary" data-i18n="hero_cta">See Our Menu</a>
     </div>
     <div class="hero-scroll-indicator">
       <a href="#about" aria-label="Scroll to About Section">
@@ -74,8 +75,8 @@
         <div class="about-grid">
           
           <div class="about-text-content reveal-on-scroll">
-            <span class="section-tag">Since 2012</span>
-            <h2 class="section-title">The House of Olive</h2>
+            <span class="section-tag" data-i18n="about_tag">Since 2012</span>
+            <h2 class="section-title" data-i18n="about_title">The House of Olive</h2>
             
             <div class="decor-divider">
               <svg viewBox="0 0 100 20" width="120" height="24">
@@ -85,10 +86,10 @@
               </svg>
             </div>
 
-            <p class="about-story">
+            <p class="about-story" data-i18n="about_p1">
               Named after the timeless olive tree, <strong>Dar Zitoun</strong> stands as a tribute to the rich culinary heritage of Algeria. Located in the bustling heart of Algiers on Rue Didouche Mourad, our restaurant blends age-old recipes with contemporary culinary artistry.
             </p>
-            <p class="about-story">
+            <p class="about-story" data-i18n="about_p2">
               Every dish we serve is a story of tradition, crafted with hand-pressed olive oil from the Kabylie mountains, aromatic spices from the gates of the Sahara, and fresh produce sourced daily. Under the shade of hospitality, we invite you to gather, share, and savor the true soul of Algerian gastronomy.
             </p>
           </div>
@@ -108,9 +109,9 @@
     <section class="menu" id="menu">
       <div class="menu-container container">
         <div class="center-header reveal-on-scroll">
-          <span class="section-tag light">Culinary Delights</span>
-          <h2 class="section-title text-light">Our Menu</h2>
-          <span class="arabic-heading">قائمة الطعام</span>
+          <span class="section-tag light" data-i18n="menu_tag">Culinary Delights</span>
+          <h2 class="section-title text-light" data-i18n="menu_title">Our Menu</h2>
+          <span class="arabic-heading" data-i18n="menu_decor_subtitle">قائمة الطعام</span>
           <div class="decor-divider">
             <svg viewBox="0 0 100 20" width="120" height="24">
               <line x1="0" y1="10" x2="35" y2="10" stroke="var(--gold)" stroke-width="1.5" />
@@ -121,9 +122,9 @@
         </div>
 
         <div class="menu-tabs reveal-on-scroll">
-          <button class="menu-tab-btn active" data-target="starters">Starters</button>
-          <button class="menu-tab-btn" data-target="mains">Main Dishes</button>
-          <button class="menu-tab-btn" data-target="desserts">Desserts</button>
+          <button class="menu-tab-btn active" data-target="starters" data-i18n="menu_tab_starters">Starters</button>
+          <button class="menu-tab-btn" data-target="mains" data-i18n="menu_tab_mains">Main Dishes</button>
+          <button class="menu-tab-btn" data-target="desserts" data-i18n="menu_tab_desserts">Desserts</button>
         </div>
 
         <div class="menu-sections">
@@ -132,26 +133,26 @@
             
             <div class="menu-item reveal-on-scroll">
               <div class="menu-item-header">
-                <span class="menu-item-title"><span class="menu-emoji">🥟</span> Bourek Annabi</span>
+                <span class="menu-item-title"><span class="menu-emoji">🥟</span> <span data-i18n="menu_item_bourek">Bourek Annabi</span></span>
                 <span class="menu-item-price">550 DA</span>
               </div>
-              <p class="menu-item-description">Crispy brick pastry filled with spiced minced beef, mashed potatoes, fresh herbs, and a soft-runny egg yolk.</p>
+              <p class="menu-item-description" data-i18n="menu_item_bourek_desc">Crispy brick pastry filled with spiced minced beef, mashed potatoes, fresh herbs, and a soft-runny egg yolk.</p>
             </div>
 
             <div class="menu-item reveal-on-scroll">
               <div class="menu-item-header">
-                <span class="menu-item-title"><span class="menu-emoji">🥣</span> Shorba Frik</span>
+                <span class="menu-item-title"><span class="menu-emoji">🥣</span> <span data-i18n="menu_item_shorba">Shorba Frik</span></span>
                 <span class="menu-item-price">650 DA</span>
               </div>
-              <p class="menu-item-description">A rich, slow-simmered traditional soup of cracked green wheat, tender lamb, chickpeas, and fresh coriander.</p>
+              <p class="menu-item-description" data-i18n="menu_item_shorba_desc">A rich, slow-simmered traditional soup of cracked green wheat, tender lamb, chickpeas, and fresh coriander.</p>
             </div>
 
             <div class="menu-item reveal-on-scroll">
               <div class="menu-item-header">
-                <span class="menu-item-title"><span class="menu-emoji">🌶️</span> Hmiss & Kesra</span>
+                <span class="menu-item-title"><span class="menu-emoji">🌶️</span> <span data-i18n="menu_item_hmiss">Hmiss & Kesra</span></span>
                 <span class="menu-item-price">450 DA</span>
               </div>
-              <p class="menu-item-description">Flame-roasted sweet peppers and tomatoes mashed with garlic and cold-pressed olive oil, served with warm traditional flatbread.</p>
+              <p class="menu-item-description" data-i18n="menu_item_hmiss_desc">Flame-roasted sweet peppers and tomatoes mashed with garlic and cold-pressed olive oil, served with warm traditional flatbread.</p>
             </div>
 
           </div>
@@ -161,26 +162,26 @@
             
             <div class="menu-item">
               <div class="menu-item-header">
-                <span class="menu-item-title"><span class="menu-emoji">🍲</span> Couscous Royal</span>
+                <span class="menu-item-title"><span class="menu-emoji">🍲</span> <span data-i18n="menu_item_couscous">Couscous Royal</span></span>
                 <span class="menu-item-price">1,850 DA</span>
               </div>
-              <p class="menu-item-description">Steamed, hand-rolled semolina topped with tender lamb shank, slow-cooked chicken, merguez, and seasonal vegetables in a rich broth.</p>
+              <p class="menu-item-description" data-i18n="menu_item_couscous_desc">Steamed, hand-rolled semolina topped with tender lamb shank, slow-cooked chicken, merguez, and seasonal vegetables in a rich broth.</p>
             </div>
 
             <div class="menu-item">
               <div class="menu-item-header">
-                <span class="menu-item-title"><span class="menu-emoji">🍗</span> Tajine Zitoun</span>
+                <span class="menu-item-title"><span class="menu-emoji">🍗</span> <span data-i18n="menu_item_tajine">Tajine Zitoun</span></span>
                 <span class="menu-item-price">1,450 DA</span>
               </div>
-              <p class="menu-item-description">Succulent chicken slow-cooked with green olives, fresh mushrooms, and baby carrots in a delicate lemon and saffron sauce.</p>
+              <p class="menu-item-description" data-i18n="menu_item_tajine_desc">Succulent chicken slow-cooked with green olives, fresh mushrooms, and baby carrots in a delicate lemon and saffron sauce.</p>
             </div>
 
             <div class="menu-item">
               <div class="menu-item-header">
-                <span class="menu-item-title"><span class="menu-emoji">🍜</span> Rechta Algéroise</span>
+                <span class="menu-item-title"><span class="menu-emoji">🍜</span> <span data-i18n="menu_item_rechta">Rechta Algéroise</span></span>
                 <span class="menu-item-price">1,350 DA</span>
               </div>
-              <p class="menu-item-description">Silky, hand-stretched noodles topped with chicken, turnips, and chickpeas, simmered in a light cinnamon-infused white sauce.</p>
+              <p class="menu-item-description" data-i18n="menu_item_rechta_desc">Silky, hand-stretched noodles topped with chicken, turnips, and chickpeas, simmered in a light cinnamon-infused white sauce.</p>
             </div>
 
           </div>
@@ -190,26 +191,26 @@
             
             <div class="menu-item">
               <div class="menu-item-header">
-                <span class="menu-item-title"><span class="menu-emoji">🥮</span> Baklawa</span>
+                <span class="menu-item-title"><span class="menu-emoji">🥮</span> <span data-i18n="menu_item_baklawa">Baklawa</span></span>
                 <span class="menu-item-price">400 DA</span>
               </div>
-              <p class="menu-item-description">Delicate layers of crispy filo pastry filled with roasted almonds and walnuts, sweetened with pure honey and orange blossom water.</p>
+              <p class="menu-item-description" data-i18n="menu_item_baklawa_desc">Delicate layers of crispy filo pastry filled with roasted almonds and walnuts, sweetened with pure honey and orange blossom water.</p>
             </div>
 
             <div class="menu-item">
               <div class="menu-item-header">
-                <span class="menu-item-title"><span class="menu-emoji">🍯</span> Qalb el Louz</span>
+                <span class="menu-item-title"><span class="menu-emoji">🍯</span> <span data-i18n="menu_item_qalb">Qalb el Louz</span></span>
                 <span class="menu-item-price">300 DA</span>
               </div>
-              <p class="menu-item-description">Classic Algiers semolina cake, rich with ground almonds, deeply soaked in honey syrup and scented with orange blossom.</p>
+              <p class="menu-item-description" data-i18n="menu_item_qalb_desc">Classic Algiers semolina cake, rich with ground almonds, deeply soaked in honey syrup and scented with orange blossom.</p>
             </div>
 
             <div class="menu-item">
               <div class="menu-item-header">
-                <span class="menu-item-title"><span class="menu-emoji">🥣</span> Tamina</span>
+                <span class="menu-item-title"><span class="menu-emoji">🥣</span> <span data-i18n="menu_item_tamina">Tamina</span></span>
                 <span class="menu-item-price">350 DA</span>
               </div>
-              <p class="menu-item-description">Traditional toasted semolina sweet made with honey and butter, decorated with a dusting of cinnamon and toasted almonds.</p>
+              <p class="menu-item-description" data-i18n="menu_item_tamina_desc">Traditional toasted semolina sweet made with honey and butter, decorated with a dusting of cinnamon and toasted almonds.</p>
             </div>
 
           </div>
@@ -222,9 +223,9 @@
     <section class="gallery" id="gallery">
       <div class="gallery-container container">
         <div class="center-header reveal-on-scroll">
-          <span class="section-tag">Visual Feasts</span>
-          <h2 class="section-title">Our Gallery</h2>
-          <span class="arabic-heading">المعرض</span>
+          <span class="section-tag" data-i18n="gallery_tag">Visual Feasts</span>
+          <h2 class="section-title" data-i18n="gallery_title">Our Gallery</h2>
+          <span class="arabic-heading" data-i18n="gallery_decor_subtitle">المعرض</span>
           <div class="decor-divider">
             <svg viewBox="0 0 100 20" width="120" height="24">
               <line x1="0" y1="10" x2="35" y2="10" stroke="var(--gold)" stroke-width="1.5" />
@@ -239,42 +240,42 @@
           <div class="gallery-item reveal-on-scroll">
             <img src="assets/images/gallery-1.png" alt="Crispy Algerian Bourek rolls" loading="lazy">
             <div class="gallery-overlay">
-              <span class="gallery-overlay-text">Annabian Bourek</span>
+              <span class="gallery-overlay-text" data-i18n="gallery_img1">Annabian Bourek</span>
             </div>
           </div>
 
           <div class="gallery-item reveal-on-scroll delay-100">
             <img src="assets/images/gallery-2.png" alt="Shorba Frik green wheat soup in clay bowl" loading="lazy">
             <div class="gallery-overlay">
-              <span class="gallery-overlay-text">Traditional Shorba Frik</span>
+              <span class="gallery-overlay-text" data-i18n="gallery_img2">Traditional Shorba Frik</span>
             </div>
           </div>
 
           <div class="gallery-item reveal-on-scroll delay-200">
             <img src="assets/images/gallery-3.png" alt="Tajine Zitoun with olives and chicken" loading="lazy">
             <div class="gallery-overlay">
-              <span class="gallery-overlay-text">Tajine Zitoun</span>
+              <span class="gallery-overlay-text" data-i18n="gallery_img3">Tajine Zitoun</span>
             </div>
           </div>
 
           <div class="gallery-item reveal-on-scroll">
             <img src="assets/images/gallery-4.png" alt="Traditional Algerian Couscous Royal with lamb shank" loading="lazy">
             <div class="gallery-overlay">
-              <span class="gallery-overlay-text">Couscous Royal</span>
+              <span class="gallery-overlay-text" data-i18n="gallery_img4">Couscous Royal</span>
             </div>
           </div>
 
           <div class="gallery-item reveal-on-scroll delay-100">
             <img src="assets/images/gallery-5.png" alt="Classic Baklawa pastry with almonds and honey" loading="lazy">
             <div class="gallery-overlay">
-              <span class="gallery-overlay-text">Algerian Baklawa</span>
+              <span class="gallery-overlay-text" data-i18n="gallery_img5">Algerian Baklawa</span>
             </div>
           </div>
 
           <div class="gallery-item reveal-on-scroll delay-200">
             <img src="assets/images/gallery-6.png" alt="Traditional hot mint tea poured in glass cups" loading="lazy">
             <div class="gallery-overlay">
-              <span class="gallery-overlay-text">Algerian Mint Tea</span>
+              <span class="gallery-overlay-text" data-i18n="gallery_img6">Algerian Mint Tea</span>
             </div>
           </div>
 
@@ -290,8 +291,8 @@
           
           <!-- Contact Info -->
           <div class="contact-info-panel reveal-on-scroll">
-            <span class="section-tag light">Reserve & Visit</span>
-            <h2 class="section-title text-light">Gather at Dar Zitoun</h2>
+            <span class="section-tag light" data-i18n="contact_tag">Reserve & Visit</span>
+            <h2 class="section-title text-light" data-i18n="contact_title">Gather at Dar Zitoun</h2>
             
             <div class="contact-details">
               <div class="contact-detail-item">
@@ -301,8 +302,8 @@
                   </svg>
                 </div>
                 <div>
-                  <h3>Our Address</h3>
-                  <p>42 Rue Didouche Mourad,<br>Algiers 16000, Algeria</p>
+                  <h3 data-i18n="contact_address_title">Our Address</h3>
+                  <p data-i18n="contact_address">42 Rue Didouche Mourad,<br>Algiers 16000, Algeria</p>
                 </div>
               </div>
 
@@ -313,7 +314,7 @@
                   </svg>
                 </div>
                 <div>
-                  <h3>Phone Number</h3>
+                  <h3 data-i18n="contact_phone_title">Phone Number</h3>
                   <p><a href="tel:+21300000000" class="contact-link">+213 00 00 00 00</a></p>
                 </div>
               </div>
@@ -325,19 +326,19 @@
                   </svg>
                 </div>
                 <div>
-                  <h3>Opening Hours</h3>
-                  <p>Saturday – Thursday: 12:00 PM – 11:00 PM<br>Friday: 4:00 PM – 11:00 PM</p>
+                  <h3 data-i18n="contact_hours_title">Opening Hours</h3>
+                  <p data-i18n="contact_hours">Saturday – Thursday: 12:00 PM – 11:00 PM<br>Friday: 4:00 PM – 11:00 PM</p>
                 </div>
               </div>
             </div>
 
             <!-- WhatsApp Order CTA -->
             <div class="whatsapp-cta-wrapper">
-              <a href="https://wa.me/21300000000?text=Hello%20Dar%20Zitoun,%20I'd%20like%20to%20place%20an%20order/reserve%20a%20table." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+              <a href="https://wa.me/21300000000?text=Hello%20Dar%20Zitoun,%20I'd%20like%20to%20place%20an%20order/reserve%20a%20table." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" data-i18n-href="contact_whatsapp_href">
                 <svg class="whatsapp-icon" viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
                   <path d="M12.012 2c-5.506 0-9.988 4.483-9.988 9.99 0 1.76.459 3.473 1.332 4.989L2 22l5.176-1.358c1.467.8 3.12 1.222 4.825 1.224h.005c5.503 0 9.987-4.485 9.987-9.99A9.957 9.957 0 0 0 12.012 2zm5.728 13.916c-.249.704-1.444 1.293-1.996 1.378-.512.079-1.176.136-3.376-.776-2.813-1.168-4.636-4.04-4.776-4.227-.139-.187-1.139-1.517-1.139-2.894 0-1.378.72-2.054.976-2.33.256-.277.56-.345.748-.345.187 0 .374.002.535.01.166.007.387-.064.606.464.225.542.768 1.876.837 2.015.069.138.114.3.021.485-.093.187-.139.3-.277.464-.139.162-.292.278-.418.423-.131.152-.267.31-.115.57.151.258.672 1.11 1.442 1.796.99.882 1.82 1.156 2.08 1.285.258.13.411.109.563-.064.152-.174.653-.762.827-1.02.174-.258.347-.215.584-.128.238.087 1.509.712 1.768.841.259.13.432.196.494.305.064.11.064.633-.185 1.337z"/>
                 </svg>
-                WhatsApp Order & Booking
+                <span data-i18n="contact_whatsapp_btn">WhatsApp Order & Booking</span>
               </a>
             </div>
           </div>
@@ -366,22 +367,22 @@
           <circle cx="70" cy="42" r="3" fill="var(--terracotta)"/>
         </svg>
         <span class="footer-logo-text">Dar Zitoun</span>
-        <p class="footer-tagline">Authentic Algerian Flavors in the Heart of Algiers</p>
+        <p class="footer-tagline" data-i18n="footer_tagline">Authentic Algerian Flavors in the Heart of Algiers</p>
       </div>
 
       <div class="footer-links">
-        <h3>Quick Links</h3>
+        <h3 data-i18n="footer_links_title">Quick Links</h3>
         <ul>
-          <li><a href="#hero">Home</a></li>
-          <li><a href="#about">Our Story</a></li>
-          <li><a href="#menu">Our Menu</a></li>
-          <li><a href="#gallery">Gallery</a></li>
-          <li><a href="#contact">Find Us</a></li>
+          <li><a href="#hero" data-i18n="nav_home">Home</a></li>
+          <li><a href="#about" data-i18n="nav_story">Our Story</a></li>
+          <li><a href="#menu" data-i18n="nav_menu">Our Menu</a></li>
+          <li><a href="#gallery" data-i18n="nav_gallery">Gallery</a></li>
+          <li><a href="#contact" data-i18n="nav_contact">Find Us</a></li>
         </ul>
       </div>
 
       <div class="footer-social">
-        <h3>Connect With Us</h3>
+        <h3 data-i18n="footer_social_title">Connect With Us</h3>
         <div class="social-icons">
           <!-- Facebook -->
           <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
@@ -407,8 +408,8 @@
     
     <div class="footer-bottom">
       <div class="container footer-bottom-content">
-        <p>&copy; 2026 Dar Zitoun. All Rights Reserved. Crafted with passion.</p>
-        <p class="footer-credit">Authentic Algerian Gastronomy</p>
+        <p data-i18n="footer_copyright">&copy; 2026 Dar Zitoun. All Rights Reserved. Crafted with passion.</p>
+        <p class="footer-credit" data-i18n="footer_credit">Authentic Algerian Gastronomy</p>
       </div>
     </div>
   </footer>

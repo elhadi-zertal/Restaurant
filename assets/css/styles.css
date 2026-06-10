@@ -274,6 +274,24 @@ h1, h2, h3, h4 {
   width: 100%;
 }
 
+.lang-switch-btn {
+  background: none;
+  border: 1px solid var(--gold);
+  color: var(--white);
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.lang-switch-btn:hover {
+  background-color: var(--gold);
+  color: var(--deep-green-dark);
+}
+
 /* Hamburger Menu */
 .hamburger {
   display: none;
@@ -1016,4 +1034,38 @@ h1, h2, h3, h4 {
     padding: 12px 24px;
     font-size: 0.85rem;
   }
+}
+
+/* RTL (Right to Left) Layout Overrides */
+html[dir="rtl"] {
+  font-family: var(--font-arabic), var(--font-sans);
+}
+
+html[dir="rtl"] .about-text-content {
+  padding-right: 0;
+  padding-left: 20px;
+}
+
+html[dir="rtl"] .image-frame::after {
+  left: 16px;
+  right: -16px;
+}
+
+html[dir="rtl"] .footer-links a:hover {
+  padding-left: 0;
+  padding-right: 5px;
+}
+
+html[dir="rtl"] h1, 
+html[dir="rtl"] h2, 
+html[dir="rtl"] h3, 
+html[dir="rtl"] h4,
+html[dir="rtl"] .logo-text,
+html[dir="rtl"] .footer-logo-text,
+html[dir="rtl"] .gallery-overlay-text {
+  font-family: var(--font-arabic), var(--font-serif);
+}
+
+html[dir="rtl"] .menu-tab-btn {
+  font-family: var(--font-arabic), var(--font-sans);
 }
