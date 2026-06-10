@@ -1,5 +1,7 @@
 # Dar Zitoun (دار الزيتون) — Algerian Restaurant Website
 
+🌐 **Live:** [dar-zitoun.vercel.app](https://dar-zitoun-pearl.vercel.app/)
+
 A premium, modern, and elegant single-page website built for **Dar Zitoun** (House of Olive), an authentic Algerian restaurant located at 42 Rue Didouche Mourad, Algiers.
 
 The website is fully mobile-responsive, features a rich visual layout using custom AI-generated culinary assets, smooth scroll reveal animations, an interactive Leaflet map, and a dynamic English/Arabic language switch.
